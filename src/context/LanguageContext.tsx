@@ -14,7 +14,7 @@ export const UI_TRANSLATIONS = {
       terminalHint: 'Terminal',
     },
     hero: {
-      status: 'Disponível para oportunidades Backend',
+      status: 'Engenharia de Software • Backend & APIs',
       roleTag: '// Backend Developer • Java & Spring Boot',
       location: 'Rio de Janeiro, Brasil • Linux Server & AWS',
       headlinePre: 'Construo APIs',
@@ -96,11 +96,11 @@ export const UI_TRANSLATIONS = {
       kicker: '05 // Contato & Conexões',
       title: 'Vamos conversar sobre Backend, Cloud & Arquitetura?',
       subtitle:
-        'Aberto a oportunidades como Desenvolvedor Backend (Java / Spring Boot), estágios ou posições júnior onde eu possa construir APIs sólidas, lidar com dados em produção e continuar evoluindo.',
+        'Atuando em Engenharia de Software no dia a dia — sempre aberto a trocar experiências sobre arquitetura backend em Java & Spring Boot, bancos de dados, Docker e infraestrutura cloud.',
       emailLabel: 'E-mail Direto',
       copyBtn: 'Copiar e-mail',
       copiedBtn: '✓ E-mail copiado!',
-      toastMessage: 'E-mail Leaphaz@gmail.com copiado para a área de transferência!',
+      toastMessage: 'E-mail victojose46@gmail.com copiado para a área de transferência!',
     },
     cmd: {
       placeholder: 'Buscar projetos, abrir terminal, trocar idioma ou copiar contato...',
@@ -110,7 +110,7 @@ export const UI_TRANSLATIONS = {
       groupLinks: 'Links Externos',
       toggleLang: 'Alternar idioma (PT-BR / EN)',
       openTerminal: 'Ir para o Terminal Interativo (>_)',
-      copyEmail: 'Copiar e-mail (Leaphaz@gmail.com)',
+      copyEmail: 'Copiar e-mail (victojose46@gmail.com)',
       openGithub: 'Abrir GitHub (@JoseV-001)',
       openLinkedin: 'Abrir LinkedIn (José Victor)',
     },
@@ -129,7 +129,7 @@ export const UI_TRANSLATIONS = {
       terminalHint: 'Terminal',
     },
     hero: {
-      status: 'Open to Backend Engineering opportunities',
+      status: 'Software Engineering • Backend & APIs',
       roleTag: '// Backend Developer • Java & Spring Boot',
       location: 'Rio de Janeiro, Brazil • Linux Server & AWS',
       headlinePre: 'Building resilient',
@@ -211,11 +211,11 @@ export const UI_TRANSLATIONS = {
       kicker: '05 // Contact & Links',
       title: "Let's talk about Backend, Cloud & Architecture?",
       subtitle:
-        'Open to Backend Developer roles (Java / Spring Boot), internships, or junior engineering opportunities focused on reliable APIs, relational data modeling, and scalable infrastructure.',
+        'Working daily in Software Engineering — always open to exchanging ideas on Java & Spring Boot backend architecture, relational databases, Docker, and cloud infrastructure.',
       emailLabel: 'Direct Email',
       copyBtn: 'Copy email',
       copiedBtn: '✓ Email copied!',
-      toastMessage: 'Email Leaphaz@gmail.com copied to clipboard!',
+      toastMessage: 'Email victojose46@gmail.com copied to clipboard!',
     },
     cmd: {
       placeholder: 'Search projects, open terminal, switch language, or copy email...',
@@ -225,7 +225,7 @@ export const UI_TRANSLATIONS = {
       groupLinks: 'External Links',
       toggleLang: 'Switch language (PT-BR / EN)',
       openTerminal: 'Jump to Interactive Terminal (>_)',
-      copyEmail: 'Copy email (Leaphaz@gmail.com)',
+      copyEmail: 'Copy email (victojose46@gmail.com)',
       openGithub: 'Open GitHub (@JoseV-001)',
       openLinkedin: 'Open LinkedIn (José Victor)',
     },

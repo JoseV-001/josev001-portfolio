@@ -34,7 +34,7 @@ export default function PortfolioPage() {
   }, []);
 
   const handleCopyEmail = () => {
-    const email = 'Leaphaz@gmail.com';
+    const email = 'victojose46@gmail.com';
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(email).catch(() => {});
     }

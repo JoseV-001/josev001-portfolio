@@ -147,7 +147,7 @@ export function InteractiveTerminal({ expanded, onToggle }: InteractiveTerminalP
       output = (
         <div className="space-y-1 text-slate-300">
           <p>
-            Email: <span className="text-emerald-300">Leaphaz@gmail.com</span>
+            Email: <span className="text-emerald-300">victojose46@gmail.com</span>
           </p>
           <p>
             GitHub: <span className="text-purple-300">https://github.com/JoseV-001</span>

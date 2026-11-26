@@ -98,10 +98,10 @@ export function StackAndContact({ copied, onCopyEmail }: StackAndContactProps) {
                   </div>
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <a
-                      href="mailto:Leaphaz@gmail.com"
+                      href="mailto:victojose46@gmail.com"
                       className="font-mono text-sm font-semibold text-purple-300 hover:text-white"
                     >
-                      Leaphaz@gmail.com
+                      victojose46@gmail.com
                     </a>
                     <button
                       type="button"
