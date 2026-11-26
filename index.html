@@ -1,263 +1,572 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Meu portfólio. Aqui apresento meus projetos de desenvolvimento e arquitetura backend com Java e Spring Boot.">
-	<meta name="author" content="José Victor">
-	<title>José Victor | Desenvolvedor Backend</title>
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
-		rel="stylesheet">
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" href="css/animations.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de José Victor — Desenvolvedor Backend focado em Java, Spring Boot, PostgreSQL, Redis, Docker, AWS e microsserviços de IA integrados com Next.js e TypeScript.">
+  <meta name="author" content="José Victor">
+  <meta name="theme-color" content="#09090B">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="José Victor | Backend Developer — Java, Spring Boot & Cloud">
+  <meta property="og:description" content="APIs REST resilientes, pipelines batch, cache distribuído com Redis, cloud na AWS e microsserviços de IA.">
+  <meta property="og:url" content="https://josev-001.github.io/josev001-portfolio/">
+
+  <title>José Victor | Backend Developer</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-	<!-- Header -->
-	<header class="header">
-		<div class="container header-content">
-			<div class="logo">
-				<a class="logo-link" href="index.html" aria-label="Ir para a página inicial de José Victor">
-					<img src="img/logo.png" alt="Logo José Victor" width="56" height="56">
-				</a>
-			</div>
+  <!-- Background Ambient Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--mid" aria-hidden="true"></div>
 
-			<nav aria-label="Navegação principal">
-				<ul class="nav-list">
-					<li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
-					<li><a class="nav-link" href="about.html">Sobre</a></li>
-					<li><a class="nav-link" href="projects.html">Projetos</a></li>
-					<li><a class="nav-link" href="contact.html">Contato</a></li>
-				</ul>
-			</nav>
-		</div>
-	</header>
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap" id="top">
+    <nav class="navbar glass" aria-label="Navegação principal">
+      <a href="#top" class="brand" aria-label="José Victor - Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <polyline points="16 6 22 12 16 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+        </span>
+        <span class="brand-name">José Victor<span class="brand-dot">.</span></span>
+        <span class="brand-role mono">backend</span>
+      </a>
 
-	<!-- Main -->
-	<main>
-		<!-- Seção Hero -->
-		<section id="home" class="hero" aria-labelledby="hero-title">
-			<div class="hero-content">
-				<div class="hero-text">
-					<img class="hero-brand" src="img/software-engineer.png" alt="Logo com nome e função de José Victor"
-						width="520" height="180">
-					<p>Olá, eu sou</p>
-					<h1 id="hero-title">José Victor</h1>
-					<h2>Desenvolvedor Backend</h2>
-					<h3>Descrição</h3>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
+        <li><a href="#stack" class="nav-link" data-i18n="nav.stack">Stack &amp; Arquitetura</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
+      </ul>
 
-					<p>Minha base de desenvolvimento está no ecossistema Java, com foco na criação de aplicações backend
-						modernas, seguras e escaláveis. Utilizo tecnologias consolidadas para desenvolver APIs REST,
-						sistemas corporativos e integrações, sempre aplicando boas práticas de arquitetura e qualidade
-						de código.</p>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Seletor de idioma">
+          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
 
-					<ul aria-label="Tecnologias principais">
-						<li>Java</li>
-						<li>Spring Boot</li>
-						<li>MySQL</li>
-						<li>PostgreSQL</li>
-					</ul>
+        <a href="https://github.com/JoseV-001" target="_blank" rel="noopener noreferrer" class="btn btn-github btn-sm">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>JoseV-001</span>
+        </a>
 
-					<div class="hero-buttons">
-						<a class="btn btn-primary" href="projects.html">Ver Projetos</a>
-						<a class="btn btn-outline" href="contact.html">Entrar em Contato</a>
-					</div>
-				</div>
-			</div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
 
-			<figure class="hero-media">
-				<img src="img/perfil.png" alt="Foto de perfil de José Victor" width="400" height="400">
-			</figure>
-		</section>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer glass" id="mobile-drawer" hidden>
+      <a href="#about" class="mobile-link" data-i18n="nav.about">Sobre</a>
+      <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projetos</a>
+      <a href="#stack" class="mobile-link" data-i18n="nav.stack">Stack &amp; Arquitetura</a>
+      <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contato</a>
+      <a href="https://github.com/JoseV-001" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-link--accent">GitHub • JoseV-001 ↗</a>
+    </div>
+  </header>
 
-		<!-- Seção Sobre -->
-		<section id="sobre" aria-labelledby="sobre-title">
-			<h2 id="sobre-title">Sobre</h2>
-			<p>Sou desenvolvedor backend com foco em Java e Spring Boot, interessado em arquitetura de software, bancos
-				de dados relacionais e construção de sistemas escaláveis.
-				Busco transformar requisitos em soluções técnicas claras, organizadas e de fácil manutenção.</p>
-			<a href="about.html">Saiba mais</a>
-		</section>
+  <main>
+    <!-- Hero Section (2 Columns) -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <!-- Left Column: Positioning, Bio & Actions -->
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Disponível para oportunidades Backend</span>
+          </div>
 
-		<!-- Seção Stack Tecnológica -->
-		<section id="stack" aria-labelledby="stack-title">
-			<h2 id="stack-title">Stack Tecnológica</h2>
+          <div class="hero-identity">
+            <div class="avatar-ring">
+              <img src="img/perfil.png" alt="Foto de perfil de José Victor" class="avatar-img" width="72" height="72">
+            </div>
+            <div>
+              <p class="hero-greeting mono" data-i18n="hero.greeting">// Engenheiro Backend • Java &amp; Spring Boot</p>
+              <p class="hero-location" data-i18n="hero.location">Rio de Janeiro, Brasil • Homelab &amp; AWS</p>
+            </div>
+          </div>
 
-			<article aria-labelledby="backend-title">
-				<h3 id="backend-title">Backend</h3>
-				<ul>
-					<li>Java</li>
-					<li>Spring Boot</li>
-					<li>Spring Data JPA</li>
-					<li>Hibernate</li>
-					<li>REST APIs</li>
-				</ul>
-			</article>
+          <h1 class="hero-title">
+            <span data-i18n="hero.headlinePre">Construo APIs</span>
+            <span class="text-gradient" data-i18n="hero.headlineAccent">resilientes &amp; sistemas</span>
+            <span data-i18n="hero.headlinePost">orientados a dados.</span>
+          </h1>
 
-			<article aria-labelledby="database-title">
-				<h3 id="database-title">Banco de Dados</h3>
-				<ul>
-					<li>MySQL</li>
-					<li>PostgreSQL</li>
-					<li>SQL</li>
-					<li>MongoDB</li>
-				</ul>
-			</article>
+          <p class="hero-description" data-i18n="hero.description">
+            Desenvolvedor Backend com base sólida em <strong>Java e Spring Boot</strong>, focado em APIs REST escaláveis, processamento batch, estratégias avançadas de cache com Redis e microsserviços de IA em Python/FastAPI — com autonomia para integrar interfaces funcionais em <strong>Next.js e TypeScript</strong> de ponta a ponta.
+          </p>
 
-			<article aria-labelledby="frontend-title">
-				<h3 id="frontend-title">Front-end</h3>
-				<ul>
-					<li>HTML5</li>
-					<li>CSS3</li>
-					<li>JavaScript</li>
-				</ul>
-			</article>
+          <div class="hero-highlights">
+            <span class="chip">Java &amp; Spring Boot</span>
+            <span class="chip">PostgreSQL &amp; Redis</span>
+            <span class="chip">Docker &amp; Linux</span>
+            <span class="chip">AWS ECS Fargate</span>
+            <span class="chip">Python &amp; FastAPI</span>
+            <span class="chip">Next.js &amp; TypeScript</span>
+          </div>
 
-			<article aria-labelledby="tools-title">
-				<h3 id="tools-title">Ferramentas</h3>
-				<ul>
-					<li>Git</li>
-					<li>GitHub</li>
-					<li>Docker</li>
-					<li>Postman</li>
-					<li>IntelliJ IDEA</li>
-					<li>VS Code</li>
-				</ul>
-			</article>
-		</section>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Ver Projetos</span>
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/jos%C3%A9-victor-460175269/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/JoseV-001" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
 
-		<!-- Seção Projetos em Destaque -->
-		<section id="projetos" aria-labelledby="projects-title">
-			<h2 id="projects-title">Projetos em Destaque</h2>
+        <!-- Right Column: Interactive API & Architecture Preview -->
+        <div class="hero-inspector reveal" style="--delay: 0.12s;">
+          <div class="inspector glass">
+            <div class="inspector-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="inspector-title mono" data-i18n="inspector.title">Interactive API &amp; Architecture Inspector</span>
+              <button type="button" class="replay-btn mono" id="replay-request-btn" title="Replay simulated request">
+                <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span data-i18n="inspector.replay">Simular</span>
+              </button>
+            </div>
 
-			<article aria-labelledby="project-1-title">
-				<img src="https://placehold.co/640x360/161B22/8B5CF6?text=dscommerce"
-					alt="Projeto dscommerce - sistema de e-commerce backend" width="640" height="360">
-				<h3 id="project-1-title">dscommerce</h3>
-				<p>
-					Sistema de e-commerce backend desenvolvido com Java e Spring Boot, aplicando arquitetura em camadas,
-					autenticação, regras de negócio e persistência de dados. O projeto simula um ambiente real de loja
-					virtual
-					com APIs REST completas.
-				</p>
-				<p><strong>Tecnologias:</strong> Java, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, REST API</p>
-				<a href="#" aria-label="Ver detalhes do projeto dscommerce">Ver detalhes</a>
-			</article>
+            <div class="inspector-tabs" role="tablist" aria-label="Exemplos de API">
+              <button type="button" class="inspector-tab is-active mono" role="tab" aria-selected="true" data-endpoint="invest">
+                <span class="method method--get">GET</span>
+                <span>/api/v1/portfolios/summary</span>
+              </button>
+              <button type="button" class="inspector-tab mono" role="tab" aria-selected="false" data-endpoint="tradingagents">
+                <span class="method method--post">POST</span>
+                <span>/api/analyze</span>
+              </button>
+              <button type="button" class="inspector-tab mono" role="tab" aria-selected="false" data-endpoint="studysync">
+                <span class="method method--post">POST</span>
+                <span>/api/sync/clockify</span>
+              </button>
+            </div>
 
-			<article aria-labelledby="project-2-title">
-				<img src="https://placehold.co/640x360/161B22/A855F7?text=filepack-api-ecs"
-					alt="Projeto filepack-api-ecs - API na AWS ECS" width="640" height="360">
-				<h3 id="project-2-title">filepack-api-ecs</h3>
-				<p>
-					API escalável desenvolvida com Spring Boot e implantada na AWS ECS Fargate, focada em
-					containerização,
-					escalabilidade e boas práticas de cloud computing.
-				</p>
-				<p><strong>Tecnologias:</strong> Java, Spring Boot, Docker, AWS ECS, Fargate, Load Balancer</p>
-				<a href="#" aria-label="Ver detalhes do projeto filepack api ecs">Ver detalhes</a>
-			</article>
+            <div class="inspector-meta mono">
+              <span class="inspector-service" id="inspector-service">InvestPortfolio • Spring Boot</span>
+              <div class="inspector-badges">
+                <span class="status-pill status-pill--ok" id="inspector-status">200 OK</span>
+                <span class="latency-pill" id="inspector-latency">18 ms • Redis HIT</span>
+              </div>
+            </div>
 
-			<article aria-labelledby="project-3-title">
-				<img src="https://placehold.co/640x360/161B22/8B5CF6?text=Fipe-Search"
-					alt="Projeto Fipe-Search - API com Redis cache" width="640" height="360">
-				<h3 id="project-3-title">Fipe-Search</h3>
-				<p>
-					API de alta performance com implementação de cache utilizando Redis, reduzindo latência e otimizando
-					consultas de dados em tempo real.
-				</p>
-				<p><strong>Tecnologias:</strong> Java, Spring Boot, Redis, REST API</p>
-				<a href="#" aria-label="Ver detalhes do projeto Fipe Search">Ver detalhes</a>
-			</article>
+            <div class="inspector-code-wrap">
+              <pre class="inspector-code mono" id="inspector-code" aria-live="polite"></pre>
+            </div>
 
-			<article aria-labelledby="project-4-title">
-				<img src="https://placehold.co/640x360/161B22/A855F7?text=Car-Dealer"
-					alt="Projeto Car-Dealer - processamento em lote" width="640" height="360">
-				<h3 id="project-4-title">Car-Dealer</h3>
-				<p>
-					Sistema de processamento em lote com Spring Batch, integração via SFTP e geração automatizada de
-					relatórios
-					para grandes volumes de dados.
-				</p>
-				<p><strong>Tecnologias:</strong> Java 21, Spring Boot, Spring Batch, PostgreSQL, SFTP</p>
-				<a href="#" aria-label="Ver detalhes do projeto Car Dealer">Ver detalhes</a>
-			</article>
+            <div class="inspector-flow">
+              <span class="flow-label mono" data-i18n="inspector.pipelineLabel">Pipeline:</span>
+              <div class="flow-steps mono" id="inspector-flow-steps"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<article aria-labelledby="project-5-title">
-				<img src="https://placehold.co/640x360/161B22/8B5CF6?text=Concessionaria"
-					alt="Projeto sistema de gestão de concessionária" width="640" height="360">
-				<h3 id="project-5-title">Sistema de Gestão de Concessionária</h3>
-				<p>
-					Sistema completo para gestão de concessionária com controle de clientes, veículos, estoque, vendas e
-					relatórios administrativos.
-				</p>
-				<p><strong>Tecnologias:</strong> Java, Spring Boot, Thymeleaf, MySQL, Bootstrap</p>
+    <!-- About & Engineering Pillars (Asymmetric Bento Grid) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono" data-i18n="about.kicker">01 // Sobre &amp; Pilares de Engenharia</span>
+          <h2 class="section-title" data-i18n="about.title">Engenharia orientada à confiabilidade, dados e produção</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Estudante de Engenharia de Software atuando com desenvolvimento e operação real de serviços containerizados em servidor próprio Linux/Docker e implantações cloud na AWS.
+          </p>
+        </div>
 
-				<a href="#" aria-label="Ver detalhes do projeto concessionaria">Ver detalhes</a>
-			</article>
+        <div class="bento-grid">
+          <!-- Pillar 1 (Wide Top-Left) -->
+          <article class="bento-card bento-card--wide glass reveal">
+            <div class="bento-head">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </div>
+              <span class="bento-tag mono">Core Stack</span>
+            </div>
+            <h3 class="bento-title" data-i18n="bento.p1Title">Arquitetura Backend — Java &amp; Spring Boot</h3>
+            <p class="bento-text" data-i18n="bento.p1Text">
+              Construção de APIs REST em camadas, contratos com DTOs imutáveis, tratamento global de exceções, segurança OAuth2/JWT, processamento batch e regras financeiras em BigDecimal com precisão contábil e testes unitários/integração.
+            </p>
+            <div class="bento-pills mono">
+              <span>Spring Boot</span>
+              <span>Spring Security</span>
+              <span>Spring Data JPA</span>
+              <span>OAuth2 / JWT</span>
+              <span>Bean Validation</span>
+            </div>
+          </article>
 
-			<article aria-labelledby="project-6-title">
-				<img src="https://placehold.co/640x360/161B22/A855F7?text=workshop" alt="Projeto API REST workshop"
-					width="640" height="360">
-				<h3 id="project-6-title">Workshop API REST</h3>
-				<p>
-					API REST desenvolvida com Spring Boot e JPA, aplicando arquitetura em camadas, persistência com
-					Hibernate
-					e boas práticas de desenvolvimento backend.
-				</p>
-				<p><strong>Tecnologias:</strong> Java, Spring Boot, JPA, Hibernate, PostgreSQL, Docker</p>
-				<a href="#" aria-label="Ver detalhes do projeto workshop">Ver detalhes</a>
-			</article>
-		</section>
+          <!-- Pillar 2 -->
+          <article class="bento-card glass reveal" style="--delay: 0.08s;">
+            <div class="bento-head">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2a4 4 0 0 1 4 4v2h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2v2a4 4 0 0 1-8 0v-2H6a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h2V6a4 4 0 0 1 4-4z"></path>
+                  <circle cx="9" cy="12" r="1"></circle>
+                  <circle cx="15" cy="12" r="1"></circle>
+                </svg>
+              </div>
+              <span class="bento-tag mono">AI Services</span>
+            </div>
+            <h3 class="bento-title" data-i18n="bento.p2Title">Microsserviços &amp; IA Aplicada — Python &amp; FastAPI</h3>
+            <p class="bento-text" data-i18n="bento.p2Text">
+              Serviços FastAPI integrados a grafos multi-agente, roteamento de provedores de mercado (Brapi, SEC EDGAR, Yahoo Finance) e auditoria determinística de evidências para eliminar alucinações em análises financeiras.
+            </p>
+            <div class="bento-pills mono">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>Multi-Agent</span>
+              <span>Guardrails</span>
+            </div>
+          </article>
 
-		<!-- Seção Call To Action -->
-		<section id="cta" aria-labelledby="cta-title">
-			<h2 id="cta-title">Vamos conversar sobre o seu próximo projeto</h2>
-			<p>Se você precisa de um desenvolvedor backend comprometido com qualidade técnica e entrega consistente,
-				entre em contato comigo.</p>
-			<a class="btn btn-primary" href="contact.html">Contato</a>
-		</section>
-	</main>
+          <!-- Pillar 3 -->
+          <article class="bento-card glass reveal" style="--delay: 0.14s;">
+            <div class="bento-head">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <line x1="8" y1="20" x2="16" y2="20"></line>
+                  <line x1="12" y1="18" x2="12" y2="20"></line>
+                </svg>
+              </div>
+              <span class="bento-tag mono">Full-Stack Bridge</span>
+            </div>
+            <h3 class="bento-title" data-i18n="bento.p3Title">Integração Frontend — Next.js &amp; TypeScript</h3>
+            <p class="bento-text" data-i18n="bento.p3Text">
+              Autonomia para consumir minhas próprias APIs em interfaces funcionais, painéis analíticos com gráficos SVG, simuladores de rebalanceamento e fluxos de importação/exportação CSV com foco em usabilidade.
+            </p>
+            <div class="bento-pills mono">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>React</span>
+              <span>Tailwind CSS</span>
+            </div>
+          </article>
 
-	<!-- Footer -->
-	<footer class="footer">
-		<div class="container footer-content">
-			<div class="logo">
-				<a class="logo-link" href="index.html" aria-label="Ir para a página inicial de José Victor">
-					<img src="img/logo.png" alt="Logo José Victor" width="56" height="56">
-				</a>
-			</div>
+          <!-- Pillar 4 (Wide Bottom-Right) -->
+          <article class="bento-card bento-card--wide glass reveal" style="--delay: 0.18s;">
+            <div class="bento-head">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="bento-tag mono">Data &amp; Infra</span>
+            </div>
+            <h3 class="bento-title" data-i18n="bento.p4Title">Containers, Bancos &amp; Cloud — PostgreSQL, Redis, Docker &amp; AWS</h3>
+            <p class="bento-text" data-i18n="bento.p4Text">
+              Versionamento de schema com Flyway, mitigação de Cache Stampede com Redis, operação de containers e serviços no meu servidor Linux com Docker Compose, além de infraestrutura como código na AWS (ECS Fargate, ALB, CloudFormation) validada com Grafana k6.
+            </p>
+            <div class="bento-pills mono">
+              <span>PostgreSQL</span>
+              <span>Redis Cache</span>
+              <span>Flyway</span>
+              <span>Docker &amp; Linux</span>
+              <span>AWS ECS / CloudFormation</span>
+              <span>Grafana k6</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-			<nav aria-label="Navegação rápida">
-				<ul class="nav-list">
-					<li><a class="nav-link" href="index.html">Home</a></li>
-					<li><a class="nav-link" href="about.html">Sobre</a></li>
-					<li><a class="nav-link" href="projects.html">Projetos</a></li>
-					<li><a class="nav-link" href="contact.html">Contato</a></li>
-				</ul>
-			</nav>
+    <!-- Projects Showcase -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker mono" data-i18n="projects.kicker">02 // Projetos Selecionados</span>
+            <h2 class="section-title" data-i18n="projects.title">Sistemas construídos para resolver problemas reais</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              Clique em "Detalhes &amp; Arquitetura" em qualquer card para explorar o problema de engenharia, decisões de dados e fluxo arquitetural completo.
+            </p>
+          </div>
 
-			<nav aria-label="Redes sociais e contato">
-				<ul class="nav-list">
-					<li><a href="https://github.com/JoseV-001" target="_blank" rel="noopener noreferrer"
-							aria-label="Acessar o GitHub de José Victor">GitHub</a></li>
-					<li><a href="https://www.linkedin.com/in/jos%C3%A9-victor-460175269/" target="_blank"
-							rel="noopener noreferrer" aria-label="Acessar o LinkedIn de José Victor">LinkedIn</a></li>
-					<li><a href="https://wa.me/5521996061659" target="_blank" rel="noopener noreferrer"
-							aria-label="Falar com José Victor no WhatsApp">WhatsApp</a></li>
-					<li><a href="mailto:victojose46@gmail.com" aria-label="Enviar um email para José Victor">Email</a>
-					</li>
-				</ul>
-			</nav>
+          <div class="filter-bar" role="group" aria-label="Filtrar projetos por categoria">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filters.all">Todos (7)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack-ai" data-i18n="filters.fullstackAi">Full-Stack &amp; IA</button>
+            <button type="button" class="filter-btn" data-filter="backend-cloud" data-i18n="filters.backendCloud">Backend &amp; Cloud</button>
+            <button type="button" class="filter-btn" data-filter="performance-cache" data-i18n="filters.performanceCache">Performance &amp; Cache</button>
+          </div>
+        </div>
 
-			<p>&copy; 2026 José Victor. Todos os direitos reservados.</p>
-		</div>
-	</footer>
+        <!-- Featured Subsection Label -->
+        <div class="projects-group-label mono" id="featured-label">
+          <span class="group-dot"></span>
+          <span data-i18n="projects.featuredGroup">Projetos em Destaque</span>
+        </div>
 
-	<script defer src="js/effects.js"></script>
-	<script defer src="js/main.js"></script>
+        <div class="projects-grid projects-grid--featured" id="projects-featured"></div>
+
+        <div class="projects-group-label mono" id="more-label">
+          <span class="group-dot group-dot--muted"></span>
+          <span data-i18n="projects.moreGroup">Outros Projetos &amp; Provas de Conceito</span>
+        </div>
+
+        <div class="projects-grid projects-grid--secondary" id="projects-secondary"></div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Architecture Section -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono" data-i18n="stack.kicker">03 // Stack Tecnológica &amp; Ferramentas</span>
+          <h2 class="section-title" data-i18n="stack.title">Ecossistema técnico organizado por domínio</h2>
+          <p class="section-subtitle" data-i18n="stack.subtitle">
+            Tecnologias aplicadas diretamente nos repositórios em produção, homelab Linux e ambientes cloud.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card glass reveal">
+            <div class="stack-card-header">
+              <span class="stack-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </span>
+              <h3 data-i18n="stack.backendTitle">Backend &amp; APIs</h3>
+            </div>
+            <ul class="stack-list">
+              <li><span class="bullet"></span>Java &amp; Spring Boot</li>
+              <li><span class="bullet"></span>Spring Security, OAuth2 &amp; JWT</li>
+              <li><span class="bullet"></span>Spring Data JPA / Hibernate</li>
+              <li><span class="bullet"></span>Spring Batch &amp; Scheduling</li>
+              <li><span class="bullet"></span>Python &amp; FastAPI</li>
+              <li><span class="bullet"></span>APIs RESTful &amp; OpenAPI</li>
+            </ul>
+          </article>
+
+          <article class="stack-card glass reveal" style="--delay: 0.06s;">
+            <div class="stack-card-header">
+              <span class="stack-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </span>
+              <h3 data-i18n="stack.dataTitle">Bancos &amp; Cache</h3>
+            </div>
+            <ul class="stack-list">
+              <li><span class="bullet"></span>PostgreSQL &amp; MySQL</li>
+              <li><span class="bullet"></span>Redis (Cache Warming &amp; Stampede)</li>
+              <li><span class="bullet"></span>Flyway Migrations</li>
+              <li><span class="bullet"></span>SQLite (Modo Standalone / WAL)</li>
+              <li><span class="bullet"></span>MongoDB</li>
+              <li><span class="bullet"></span>Modelagem Relacional &amp; JPQL</li>
+            </ul>
+          </article>
+
+          <article class="stack-card glass reveal" style="--delay: 0.12s;">
+            <div class="stack-card-header">
+              <span class="stack-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 data-i18n="stack.frontendTitle">Frontend</h3>
+            </div>
+            <ul class="stack-list">
+              <li><span class="bullet"></span>Next.js &amp; React</li>
+              <li><span class="bullet"></span>TypeScript &amp; JavaScript (ES6+)</li>
+              <li><span class="bullet"></span>Tailwind CSS &amp; Design Systems</li>
+              <li><span class="bullet"></span>HTML5 Semântico &amp; CSS3 Grid/Flex</li>
+              <li><span class="bullet"></span>Visualização de Dados SVG</li>
+              <li><span class="bullet"></span>Integração REST &amp; Consumo Assíncrono</li>
+            </ul>
+          </article>
+
+          <article class="stack-card glass reveal" style="--delay: 0.18s;">
+            <div class="stack-card-header">
+              <span class="stack-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </span>
+              <h3 data-i18n="stack.devopsTitle">DevOps, Cloud &amp; Testes</h3>
+            </div>
+            <ul class="stack-list">
+              <li><span class="bullet"></span>Docker, Compose &amp; Linux Homelab</li>
+              <li><span class="bullet"></span>AWS ECS Fargate, ALB &amp; CloudWatch</li>
+              <li><span class="bullet"></span>IaC com AWS CloudFormation</li>
+              <li><span class="bullet"></span>Testes de Carga com Grafana k6</li>
+              <li><span class="bullet"></span>JUnit, Mockito &amp; Pytest</li>
+              <li><span class="bullet"></span>Git, GitHub Actions CI &amp; Ruff</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="section section--contact">
+      <div class="container">
+        <div class="contact-card glass reveal">
+          <div class="contact-info">
+            <span class="section-kicker mono" data-i18n="contact.kicker">04 // Contato &amp; Conexões</span>
+            <h2 class="contact-title" data-i18n="contact.title">Vamos conversar sobre Backend, Cloud &amp; Arquitetura?</h2>
+            <p class="contact-text" data-i18n="contact.text">
+              Aberto a oportunidades como Desenvolvedor Backend (Java / Spring Boot), estágios ou posições júnior/pleno onde eu possa construir APIs sólidas, lidar com dados em produção e continuar evoluindo.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <div class="email-label mono" data-i18n="contact.emailLabel">E-mail direto</div>
+              <div class="email-row">
+                <a href="mailto:Leaphaz@gmail.com" class="email-value mono">Leaphaz@gmail.com</a>
+                <button type="button" class="copy-btn mono" id="copy-email-btn" data-email="Leaphaz@gmail.com">
+                  <svg class="icon-svg icon-svg--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-email-text" data-i18n="contact.copyEmail">Copiar e-mail</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/jos%C3%A9-victor-460175269/" target="_blank" rel="noopener noreferrer" class="social-card">
+                <span class="social-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span class="mono">/in/josé-victor</span>
+                </div>
+                <span class="social-arrow">↗</span>
+              </a>
+
+              <a href="https://github.com/JoseV-001" target="_blank" rel="noopener noreferrer" class="social-card">
+                <span class="social-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>GitHub</strong>
+                  <span class="mono">@JoseV-001</span>
+                </div>
+                <span class="social-arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="footer-year"></span> José Victor • <span data-i18n="footer.rights">Desenvolvedor Backend (Java &amp; Spring Boot)</span>
+      </p>
+      <p class="footer-meta mono" data-i18n="footer.built">
+        HTML5 • CSS3 Glassmorphism • Vanilla JS • GitHub Pages
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Architecture & Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog glass">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-badges">
+          <span class="modal-category mono" id="modal-category"></span>
+          <span class="modal-featured mono" id="modal-featured" hidden>Featured</span>
+        </div>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3 class="modal-section-title mono" id="modal-problem-heading"></h3>
+          <p class="modal-section-text" id="modal-problem"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title mono" id="modal-decisions-heading"></h3>
+          <ul class="modal-decisions" id="modal-decisions"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title mono" id="modal-arch-heading"></h3>
+          <div class="arch-diagram" id="modal-diagram"></div>
+        </div>
+
+        <div class="modal-section" id="modal-metrics-wrap">
+          <h3 class="modal-section-title mono" id="modal-metrics-heading"></h3>
+          <div class="modal-metrics" id="modal-metrics"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-tags mono" id="modal-tags"></div>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-github-link">
+          <span id="modal-github-label"></span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
