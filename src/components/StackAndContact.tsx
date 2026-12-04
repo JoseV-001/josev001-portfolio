@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { STACK_CATEGORIES } from '@/data/portfolioData';
 import { SpotlightCard } from '@/components/SpotlightCard';
+import { ContactForm } from '@/components/ContactForm';
 import { useLanguage } from '@/context/LanguageContext';
 
 interface StackAndContactProps {
@@ -77,20 +78,20 @@ export function StackAndContact({ copied, onCopyEmail }: StackAndContactProps) {
       <section id="contact" className="relative z-10 pb-20 pt-10">
         <div className="mx-auto max-w-6xl px-4">
           <SpotlightCard className="p-8 sm:p-10">
-            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-              <div className="lg:col-span-7">
-                <span className="mb-2 inline-block font-mono text-xs tracking-wider text-purple-300">
-                  {t.contact.kicker}
-                </span>
-                <h2 className="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
-                  {t.contact.title}
-                </h2>
-                <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-                  {t.contact.subtitle}
-                </p>
-              </div>
+            <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+              <div className="space-y-5 lg:col-span-5">
+                <div>
+                  <span className="mb-2 inline-block font-mono text-xs tracking-wider text-purple-300">
+                    {t.contact.kicker}
+                  </span>
+                  <h2 className="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                    {t.contact.title}
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+                    {t.contact.subtitle}
+                  </p>
+                </div>
 
-              <div className="space-y-4 lg:col-span-5">
                 <div className="rounded-2xl border border-violet-500/30 bg-black/60 p-4">
                   <div className="mb-1.5 flex items-center gap-1.5 font-mono text-xs text-slate-400">
                     <Mail className="h-3.5 w-3.5 text-purple-400" />
@@ -118,7 +119,7 @@ export function StackAndContact({ copied, onCopyEmail }: StackAndContactProps) {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                   <a
                     href="https://www.linkedin.com/in/jos%C3%A9-victor-460175269/"
                     target="_blank"
@@ -155,6 +156,10 @@ export function StackAndContact({ copied, onCopyEmail }: StackAndContactProps) {
                     <ArrowUpRight className="h-4 w-4 text-slate-400" />
                   </a>
                 </div>
+              </div>
+
+              <div className="lg:col-span-7">
+                <ContactForm />
               </div>
             </div>
           </SpotlightCard>
